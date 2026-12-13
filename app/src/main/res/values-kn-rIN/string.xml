@@ -37,4 +37,20 @@
     <string name="qc_about_feedback_discussion">ಪ್ರತಿಕ್ರಿಯೆ ಮತ್ತು ಚರ್ಚೆ</string>
     <string name="qc_about_privacy_policy">ಗೋಪನೀಯತಾ ನೀತಿ</string>
     <string name="qc_about_privacy_policy_button">ನಮ್ಮ Privacy Policy ನೋಡಲು ಕ್ಲಿಕ್ ಮಾಡಿ</string>
+
+    <!-- Splash & Onboarding -->
+    <string name="qc_splash_tagline">ಕರೆನ್ಸಿ ಮತ್ತು ಆರೋಗ್ಯ ಮಾಹಿತಿ</string>
+    <string name="qc_onboarding_title_1">ಕರೆನ್ಸಿ ಮತ್ತು ಆರೋಗ್ಯ</string>
+    <string name="qc_onboarding_desc_1">ಹಣಕಾಸು ಮತ್ತು ಆರೋಗ್ಯ ಮಾಹಿತಿಗಾಗಿ ನಿಮ್ಮ ಆಲ್-ಇನ್-ಒನ್ ಆ್ಯಪ್.</string>
+    <string name="qc_onboarding_title_2">ಕರೆನ್ಸಿ ಪರಿವರ್ತಕ</string>
+    <string name="qc_onboarding_desc_2">ನೈಜ-ಸಮಯದ ವಿನಿಮಯ ದರಗಳೊಂದಿಗೆ ನವೀಕೃತವಾಗಿರಿ ಮತ್ತು ಸುಲಭವಾಗಿ ಕರೆನ್ಸಿಗಳನ್ನು ಪರಿವರ್ತಿಸಿ.</string>
+    <string name="qc_onboarding_title_3">ಬಿಎಮ್‌ಐ ಕ್ಯಾಲ್ಕುಲೇಟರ್</string>
+    <string name="qc_onboarding_desc_3">ನಮ್ಮ ಬಿಎಮ್‌ಐ ಕ್ಯಾಲ್ಕುಲೇಟರ್‌ನೊಂದಿಗೆ ನಿಮ್ಮ ಆರೋಗ್ಯವನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ ಮತ್ತು ದೇಹದ ರಚನೆಯ ಒಳನೋಟಗಳನ್ನು ಪಡೆಯಿರಿ.</string>
+    <string name="qc_onboarding_next">ಮುಂದೆ</string>
+    <string name="qc_onboarding_get_started">ಪ್ರಾರಂಭಿಸಿ</string>
+    <string name="qc_onboarding_skip">ಬಿಟ್ಟುಬಿಡಿ</string>
+    <string name="qc_onboarding_step">%1$d / %2$d</string>
+    <string name="qc_onboarding_sample_rates">ಇಂಟರಾಕ್ಟಿವ್ ದರ ಪೂರ್ವವೀಕ್ಷಣೆ</string>
+    <string name="qc_onboarding_sample_bmi">ಬಿಎಮ್‌ಐ ಶ್ರೇಣಿ ಪ್ರಯತ್ನಿಸಿ</string>
+    <string name="qc_onboarding_tap_swap">ಕರೆನ್ಸಿ ಬದಲಿಸಿ</string>
 </resources>
