@@ -38,6 +38,12 @@
     <string name="qc_about_privacy_policy">ಗೋಪನೀಯತಾ ನೀತಿ</string>
     <string name="qc_about_privacy_policy_button">ನಮ್ಮ Privacy Policy ನೋಡಲು ಕ್ಲಿಕ್ ಮಾಡಿ</string>
 
+    <!-- Alert Dialogue -->
+    <string name="qc_alert_dialog_title">ಆ್ಯಪ್ ಮುಚ್ಚಿ</string>
+    <string name="qc_alert_dialog_message">ನೀವು ಖಚಿತವಾಗಿ ಆ್ಯಪ್ ಮುಚ್ಚಲು ಬಯಸುವಿರಾ?</string>
+    <string name="qc_alert_dialog_positive">ವಜಾಗೊಳಿಸಿ</string>
+    <string name="qc_alert_dialog_negative">ಆ್ಯಪ್ ಮುಚ್ಚಿ</string>
+
     <!-- Splash & Onboarding -->
     <string name="qc_splash_tagline">ಕರೆನ್ಸಿ ಮತ್ತು ಆರೋಗ್ಯ ಮಾಹಿತಿ</string>
     <string name="qc_onboarding_title_1">ಕರೆನ್ಸಿ ಮತ್ತು ಆರೋಗ್ಯ</string>

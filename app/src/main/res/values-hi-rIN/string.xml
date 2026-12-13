@@ -38,6 +38,12 @@
     <string name="qc_about_privacy_policy">गोपनीयता नीति</string>
     <string name="qc_about_privacy_policy_button">हमारी Privacy Policy देखने के लिए क्लिक करें</string>
 
+    <!-- Alert Dialogue -->
+    <string name="qc_alert_dialog_title">ऐप बंद करें</string>
+    <string name="qc_alert_dialog_message">क्या आप वाकई ऐप बंद करना चाहते हैं?</string>
+    <string name="qc_alert_dialog_positive">रद्द करें</string>
+    <string name="qc_alert_dialog_negative">ऐप बंद करें</string>
+
     <!-- Splash & Onboarding -->
     <string name="qc_splash_tagline">मुद्रा और स्वास्थ्य अंतर्दृष्टि</string>
     <string name="qc_onboarding_title_1">मुद्रा और स्वास्थ्य</string>
