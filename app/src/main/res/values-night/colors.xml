@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Theme-adaptive Launcher & Splash tokens (API 26-30 Dark fallback) -->
+    <color name="ic_launcher_bg_start">#FF142334</color>
+    <color name="ic_launcher_bg_end">#FF0B1520</color>
+    <color name="ic_launcher_symbol_primary">#FF8AB4F8</color>
+    <color name="ic_launcher_symbol_secondary">#FF6DD58C</color>
+    <color name="ic_splash_window_bg">#FF101418</color>
+</resources>
