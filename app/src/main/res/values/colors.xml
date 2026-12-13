@@ -7,4 +7,11 @@
     <color name="teal_700">#FF018786</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Theme-adaptive Launcher & Splash tokens (API 26-30 Light fallback) -->
+    <color name="ic_launcher_bg_start">#FFE6F0FA</color>
+    <color name="ic_launcher_bg_end">#FFCFE2F6</color>
+    <color name="ic_launcher_symbol_primary">#FF0B57D0</color>
+    <color name="ic_launcher_symbol_secondary">#FF146C2E</color>
+    <color name="ic_splash_window_bg">#FFFFFFFF</color>
 </resources>
