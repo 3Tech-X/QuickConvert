@@ -9,7 +9,7 @@ plugins {
 
 android {
     namespace = "com.three.tech.quickconvert"
-    compileSdk = 36
+    compileSdk = 37
     buildFeatures {
         buildConfig = true
     }
@@ -24,9 +24,9 @@ android {
     defaultConfig {
         applicationId = "com.three.tech.quickconvert"
         minSdk = 26
-        targetSdk = 36
-        versionCode = 8
-        versionName = "1.1.0"
+        targetSdk = 37
+        versionCode = 9
+        versionName = "2.0.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
@@ -44,7 +44,7 @@ android {
             isShrinkResources = true
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
-                "proguard-rules.pro"
+                "proguard-rules.pro",
             )
             signingConfig = signingConfigs.getByName("release")
         }

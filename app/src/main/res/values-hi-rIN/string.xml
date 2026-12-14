@@ -38,4 +38,26 @@
     <string name="qc_about_privacy_policy">गोपनीयता नीति</string>
     <string name="qc_about_privacy_policy_button">हमारी Privacy Policy देखने के लिए क्लिक करें</string>
 
+    <!-- Alert Dialogue -->
+    <string name="qc_alert_dialog_title">ऐप बंद करें</string>
+    <string name="qc_alert_dialog_message">क्या आप वाकई ऐप बंद करना चाहते हैं?</string>
+    <string name="qc_alert_dialog_positive">रद्द करें</string>
+    <string name="qc_alert_dialog_negative">ऐप बंद करें</string>
+
+    <!-- Splash & Onboarding -->
+    <string name="qc_splash_tagline">मुद्रा और स्वास्थ्य अंतर्दृष्टि</string>
+    <string name="qc_onboarding_title_1">मुद्रा और स्वास्थ्य</string>
+    <string name="qc_onboarding_desc_1">वित्तीय और स्वास्थ्य अंतर्दृष्टि के लिए आपका ऑल-इन-वन ऐप।</string>
+    <string name="qc_onboarding_title_2">मुद्रा परिवर्तक</string>
+    <string name="qc_onboarding_desc_2">रीयल-टाइम विनिमय दरों से अपडेट रहें और आसानी से मुद्राएं बदलें।</string>
+    <string name="qc_onboarding_title_3">बीएमआई कैलकुलेटर</string>
+    <string name="qc_onboarding_desc_3">हमारे बीएमआई कैलकुलेटर के साथ अपने स्वास्थ्य को ट्रैक करें और शरीर की संरचना की जानकारी पाएं।</string>
+    <string name="qc_onboarding_next">आगे बढ़ें</string>
+    <string name="qc_onboarding_get_started">शुरू करें</string>
+    <string name="qc_onboarding_skip">छोड़ें</string>
+    <string name="qc_onboarding_step">%1$d / %2$d</string>
+    <string name="qc_onboarding_sample_rates">इंटरैक्टिव दर पूर्वावलोकन</string>
+    <string name="qc_onboarding_sample_bmi">बीएमआई रेंज आज़माएं</string>
+    <string name="qc_onboarding_tap_swap">मुद्राएं बदलें</string>
+
 </resources>
