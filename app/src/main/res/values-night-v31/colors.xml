@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material You Dynamic Color Launcher & Splash tokens (API 31+ Dark) -->
+    <color name="ic_launcher_bg_start">@android:color/system_accent1_900</color>
+    <color name="ic_launcher_bg_end">@android:color/system_neutral1_900</color>
+    <color name="ic_launcher_symbol_primary">@android:color/system_accent1_200</color>
+    <color name="ic_launcher_symbol_secondary">@android:color/system_accent3_200</color>
+    <color name="ic_splash_window_bg">@android:color/system_neutral1_900</color>
+</resources>

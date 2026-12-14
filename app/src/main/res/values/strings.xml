@@ -39,9 +39,25 @@
     <string name="qc_about_privacy_policy">Privacy Policy</string>
     <string name="qc_about_privacy_policy_button">Click to View Our Privacy Policy</string>
 
-    <!-- Alert Dialogue -->>
+    <!-- Alert Dialogue -->
     <string name="qc_alert_dialog_title">Close App</string>
     <string name="qc_alert_dialog_message">Are you sure you want to close the App?</string>
     <string name="qc_alert_dialog_positive">Dismiss</string>
     <string name="qc_alert_dialog_negative">Close App</string>
+
+    <!-- Splash & Onboarding -->
+    <string name="qc_splash_tagline">Currency &amp; Health Insights</string>
+    <string name="qc_onboarding_title_1">Currency &amp; Health</string>
+    <string name="qc_onboarding_desc_1">Your all-in-one app for financial and health insights.</string>
+    <string name="qc_onboarding_title_2">Currency Converter</string>
+    <string name="qc_onboarding_desc_2">Stay updated with real-time exchange rates and convert currencies effortlessly.</string>
+    <string name="qc_onboarding_title_3">BMI Calculator</string>
+    <string name="qc_onboarding_desc_3">Track your health with our BMI calculator. Get insights into your body composition.</string>
+    <string name="qc_onboarding_next">Next</string>
+    <string name="qc_onboarding_get_started">Get Started</string>
+    <string name="qc_onboarding_skip">Skip</string>
+    <string name="qc_onboarding_step">%1$d of %2$d</string>
+    <string name="qc_onboarding_sample_rates">Interactive Rate Preview</string>
+    <string name="qc_onboarding_sample_bmi">Try BMI Spectrum</string>
+    <string name="qc_onboarding_tap_swap">Swap currencies</string>
 </resources>
